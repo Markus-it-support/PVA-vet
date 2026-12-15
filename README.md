@@ -4,22 +4,21 @@ Static HTML, CSS and JavaScript preview for the Pet Protection League Fair Vet C
 
 ## Hero media
 
-On eligible desktop layouts, the hero rotates through three muted, inline videos every six seconds with a 600 ms crossfade. Labelled dots select each video. Pause and play controls are provided. The still image is used at phone width, with Save-Data and `prefers-reduced-motion`, or when video fails. Posters are set on each video:
+The homepage hero rotates through five muted, inline videos in this order: kittens, dog, rabbit, hamster, cat. Each clip loops, uses its poster, and crossfades every six seconds. Labelled dots select each clip. Pause and play controls are provided. The still image is used at phone width, with Save-Data and `prefers-reduced-motion`, or when video fails. The media frame has a fixed aspect ratio and scrim so the hero remains stable and readable.
 
-- `assets/beach-terrier.mp4` with `assets/hero.webp`
-- `assets/cat.mp4` with `assets/cat-poster.jpg`
-- `assets/horse.mp4` with `assets/horse-poster.jpg`
+The Campaigns page includes `goat.mp4` as a supporting muted video with `goat-poster.jpg`. It follows the same desktop autoplay rules and uses the poster on smaller or reduced-motion layouts.
 
-All animal imagery is stock and illustrative, not PVA case imagery.
+## Asset licence log
 
-## Video licence log
-
-- Roman Odintsov, Pexels video 7691987, [Playing with a Cat](https://www.pexels.com/video/playing-with-a-cat-7691987/), Pexels licence.
-- Dimitri Baret, Pexels video 9542432, [A Horse Running on the Field](https://www.pexels.com/video/a-horse-running-on-the-field-9542432/), Pexels licence.
-- Ron Lach, [Close-up of a Person Petting His Dog](https://www.pexels.com/video/close-up-of-a-person-petting-his-dog-10495793/), Pexels licence.
+- `kittens.mp4`: website owner's own kittens, owner's own footage, permission given, no stock licence.
+- `dog.mp4`: Ron Lach, Pexels video 10495793, https://www.pexels.com/video/close-up-of-a-person-petting-his-dog-10495793/
+- `cat.mp4`: Roman Odintsov, Pexels video 7691987, https://www.pexels.com/video/playing-with-a-cat-7691987/
+- `rabbit.mp4`: Gustavo Fring, Pexels video 4035411, https://www.pexels.com/video/a-child-petting-a-white-rabbit-4035411/
+- `hamster.mp4`: Anna Bondarenko, Pexels video 6947343, https://www.pexels.com/video/a-beautiful-girl-holding-a-mouse-6947343/
+- `goat.mp4`: Martina Tomsic, Pexels video 4995161, https://www.pexels.com/video/person-feeding-a-goat-4995161/
 - Pexels licence: https://www.pexels.com/license/
 
-These videos and all stock images are illustrative, not PVA case imagery.
+Stock is illustrative, not PVA case imagery, except kittens which is owner's own.
 
 ## Content sources
 
@@ -30,8 +29,7 @@ These videos and all stock images are illustrative, not PVA case imagery.
 
 ## Quality gates
 
-- `OPENSSL_CONF=/dev/null node --check script.js` passes in this environment. Plain `node --check script.js` is blocked by the local OpenSSL configuration error.
-- Static internal link check: all local HTML, asset and README targets resolve. External links are source links.
-- At 390 px, layout uses one-column cards, hides video and keeps the still fallback. Verify `scrollWidth` equals `clientWidth` in a browser before upload.
+- `OPENSSL_CONF=/dev/null node --check script.js` passes. Plain `node --check script.js` is blocked by this machine's local OpenSSL configuration error.
+- At 390 px, the homepage has no horizontal overflow and hides video in favour of the still fallback.
 - Measured colour ratios: ink on cream 16.06:1, burgundy on cream 11.28:1, white on burgundy 11.87:1, white on blue 10.74:1, white on red 6.91:1, white on purple 11.17:1, white on dark 17.49:1. These pass WCAG AA for normal text.
 - Still required before launch: real phone and assistive-technology checks, final PVA operator and privacy wording, approved donation provider, recipient bank details, gift wording, contributor destination and mailbox.
