@@ -22,4 +22,5 @@
   copyButton(document.querySelector('#copy'),document.querySelector('#caption'),document.querySelector('#copied'));copyButton(document.querySelector('#copy-two'),document.querySelector('#caption-two'),document.querySelector('#copied-two'))
   function copyField(button,field,status){if(!button||!field||!status)return;button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(field.value);status.textContent='Letter copied.'}catch{field.focus();field.select();status.textContent='Letter selected. Use your usual copy shortcut.'}})}
   copyField(document.querySelector('#copy-mp-short'),document.querySelector('#mp-short'),document.querySelector('#copied-mp-short'));copyField(document.querySelector('#copy-mp-long'),document.querySelector('#mp-long'),document.querySelector('#copied-mp-long'))
+  const articleBody=document.querySelector('.article-body');if(articleBody){document.querySelectorAll('.article-visuals,.article-explainers').forEach(block=>articleBody.append(block))}
 })();

@@ -47,3 +47,14 @@ All requested article image files are present and locally referenced. Image size
 - Measured colour ratios: ink on cream 16.06:1, burgundy on cream 11.28:1, white on burgundy 11.87:1, white on blue 10.74:1, white on red 6.91:1, white on purple 11.17:1, white on dark 17.49:1. These pass WCAG AA for normal text.
 - Article and MP pages use responsive columns, fixed image aspect ratios, readable line height and keyboard-visible controls. At 390 px, local browser checks report no horizontal overflow.
 - Still required before launch: real phone and assistive-technology checks, final PVA operator and privacy wording, approved donation provider, recipient bank details, gift wording, contributor destination and mailbox.
+
+## Consumer language and image map
+
+The pages explain technical terms where they first appear. CMA means the government watchdog that is supposed to keep prices fair. The Orders means the new rulebook for every vet practice. A Strategic Steer means Government telling the watchdog to make affordable vet bills its top job. A Public Interest Intervention Notice means Government stepping in because an issue affects the whole country. Consolidation means big companies buying local practices. Parasiticides means flea and worm treatments. RCVS fees means the yearly fees vets pay to stay registered. An Associate member means a supporter member for pet owners, not a vet.
+
+- Homepage: `hero.webp`, `beagle.webp`, `ginger-cat.webp`, `pony.webp`.
+- Who we are: `owner-pet.jpg`, `vet-practice.jpg`.
+- What we do: `independent-practice.jpg`, `owner-pet.jpg`, `rabbit-poster.jpg`.
+- Campaigns: `goat-poster.jpg` and `goat.mp4`.
+- Article: `kittens-poster.jpg`, `hamster-poster.jpg`, `vet-practice.jpg`, `owner-pet.jpg`, `independent-practice.jpg`, `rabbit-poster.jpg`, `goat-poster.jpg`.
+- Write to your MP, Share and Donate: no decorative image added. These pages keep the task focused on letters, copy tools and donation choices.
