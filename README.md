@@ -66,3 +66,4 @@ The pages explain technical terms where they first appear. CMA means the governm
 - Native phone sharing appears first when `navigator.share` is available.
 - Share pages measured at 390px: document width matched viewport width with no horizontal overflow.
 - Open Graph title, description, image, URL and type tags are added on every page. The shared image is `assets/kittens-poster.jpg`.
+- Petition block QA: burgundy panel with white text and white button with burgundy text. Contrast ratios are 11.87:1 in both directions, measured against the existing colour palette. The five petition pages are 390px overflow-free and the Parliament link opens in a new tab without tracking.
