@@ -58,3 +58,11 @@ The pages explain technical terms where they first appear. CMA means the governm
 - Campaigns: `goat-poster.jpg` and `goat.mp4`.
 - Article: `kittens-poster.jpg`, `hamster-poster.jpg`, `vet-practice.jpg`, `owner-pet.jpg`, `independent-practice.jpg`, `rabbit-poster.jpg`, `goat-poster.jpg`.
 - Write to your MP, Share and Donate: no decorative image added. These pages keep the task focused on letters, copy tools and donation choices.
+## Share controls QA
+
+- Share controls use plain links or browser APIs only. No tracking scripts and no cookies.
+- Buttons are generated on the six campaign pages: homepage, Who we are, article, What we do, Campaigns and Share.
+- Platforms tested in the browser: WhatsApp, Facebook, Messenger, X, Threads, Instagram copy, TikTok copy, LinkedIn, Reddit, Telegram, Pinterest, Email and Copy link.
+- Native phone sharing appears first when `navigator.share` is available.
+- Share pages measured at 390px: document width matched viewport width with no horizontal overflow.
+- Open Graph title, description, image, URL and type tags are added on every page. The shared image is `assets/kittens-poster.jpg`.
