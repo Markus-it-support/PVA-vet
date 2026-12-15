@@ -20,16 +20,30 @@ The Campaigns page includes `goat.mp4` as a supporting muted video with `goat-po
 
 Stock is illustrative, not PVA case imagery, except kittens which is owner's own.
 
+Article image licence log:
+
+- `vet-practice.jpg`: Tima Miroshnichenko, Pexels video 6235013.
+- `owner-pet.jpg`: Sam Lion, Pexels video 6001374.
+- `independent-practice.jpg`: Gustavo Fring, Pexels video 6816856.
+- `kittens-poster.jpg`: owner's own kittens, owner's own footage, permission given, no stock licence.
+- `rabbit-poster.jpg`: Gustavo Fring, Pexels video 4035411.
+- `hamster-poster.jpg`: Anna Bondarenko, Pexels video 6947343.
+- `goat-poster.jpg`: Martina Tomsic, Pexels video 4995161.
+
+All requested article image files are present and locally referenced. Image sizes are under 250 KB each. Stock is illustrative, not PVA case imagery, except kittens which is owner's own.
+
 ## Content sources
 
 - CMA review and timetable: [veterinary services market for pets review](https://www.gov.uk/cma-cases/veterinary-services-market-for-pets-review), [larger veterinary businesses](https://www.gov.uk/guidance/large-veterinary-businesses-complying-with-the-cmas-order), [smaller veterinary businesses](https://www.gov.uk/guidance/small-veterinary-businesses-complying-with-the-cmas-order).
 - Waterways and parasiticides: [November 2026 parliamentary answer](https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/HL5205). Copy keeps evidence, inquiry recommendation and policy separate, states no ban, and never advises stopping treatment.
 - Practical help: [PDSA eligibility](https://www.pdsa.org.uk/faqs/eligibility), [Blue Cross eligibility](https://www.bluecross.org.uk/veterinary-care/client/eligibility-checker), [RSPCA financial help](https://www.rspca.org.uk/whatwedo/care/financial), and [RCVS fees and pricing](https://www.rcvs.org.uk/animal-owners/help-and-advice/fees-and-pricing).
 - Associate membership and professional contact: [pva.vet](https://www.pva.vet/), [join us](https://www.pva.vet/joinus), [contact](https://www.pva.vet/contact).
+- MP lookup: [TheyWorkForYou](https://www.theyworkforyou.com/mp/) and [official Parliament members search](https://members.parliament.uk/members/commons). The site stores no postcode and collects no personal data.
 
 ## Quality gates
 
 - `OPENSSL_CONF=/dev/null node --check script.js` passes. Plain `node --check script.js` is blocked by this machine's local OpenSSL configuration error.
 - At 390 px, the homepage has no horizontal overflow and hides video in favour of the still fallback.
 - Measured colour ratios: ink on cream 16.06:1, burgundy on cream 11.28:1, white on burgundy 11.87:1, white on blue 10.74:1, white on red 6.91:1, white on purple 11.17:1, white on dark 17.49:1. These pass WCAG AA for normal text.
+- Article and MP pages use responsive columns, fixed image aspect ratios, readable line height and keyboard-visible controls. At 390 px, local browser checks report no horizontal overflow.
 - Still required before launch: real phone and assistive-technology checks, final PVA operator and privacy wording, approved donation provider, recipient bank details, gift wording, contributor destination and mailbox.
